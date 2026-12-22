@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFECE4"/><stop offset="100%" stop-color="#DDD5C6"/>
+    </linearGradient>
+    <radialGradient id="pA" cx="35%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="30%" stop-color="#FAF7F2"/>
+      <stop offset="66%" stop-color="#E2DAD0"/><stop offset="100%" stop-color="#A69B8C"/>
+    </radialGradient>
+    <radialGradient id="pB" cx="35%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#FFFDF8"/><stop offset="30%" stop-color="#F2E4CE"/>
+      <stop offset="66%" stop-color="#CEB289"/><stop offset="100%" stop-color="#8B6E47"/>
+    </radialGradient>
+    <radialGradient id="pC" cx="35%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#FFFDFB"/><stop offset="28%" stop-color="#E6DCEB"/>
+      <stop offset="62%" stop-color="#9FA9A3"/><stop offset="100%" stop-color="#4A4D52"/>
+    </radialGradient>
+    <filter id="boxShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#4A4136" flood-opacity="0.16"/>
+    </filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+
+  <!-- Minimalist archival linen presentation box -->
+  <g filter="url(#boxShadow)">
+    <rect x="115" y="135" width="570" height="690" rx="4" fill="#F8F6F1" stroke="#C9BFA9" stroke-width="1.5"/>
+    <rect x="145" y="165" width="510" height="630" fill="#F2EFE8" stroke="#D8D0C1" stroke-width="1"/>
+  </g>
+
+  <!-- Box header engraving -->
+  <text x="400" y="215" text-anchor="middle" font-family="Cormorant Garamond, Georgia, serif" font-size="26" letter-spacing="6" fill="#1C1B19">LUMILAKE</text>
+  <text x="400" y="242" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="3.5" fill="#8A7659">SHANXIAHU GRADING REFERENCE KIT</text>
+
+  <!-- 4 neat compartments -->
+  <g fill="#FAF8F4" stroke="#DCD4C6" stroke-width="1">
+    <rect x="175" y="280" width="215" height="215"/>
+    <rect x="410" y="280" width="215" height="215"/>
+    <rect x="175" y="515" width="215" height="215"/>
+    <rect x="410" y="515" width="215" height="215"/>
+  </g>
+
+  <!-- Compartment 1: AAAA Mirror Round -->
+  <circle cx="282" cy="375" r="44" fill="url(#pA)"/>
+  <ellipse cx="268" cy="358" rx="11" ry="7" transform="rotate(-24 268 358)" fill="#FFF" opacity="0.9"/>
+  <text x="282" y="468" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="2" fill="#6E6A63">01 · AAAA MIRROR</text>
+
+  <!-- Compartment 2: AAA+ Champagne -->
+  <circle cx="517" cy="375" r="42" fill="url(#pB)"/>
+  <ellipse cx="504" cy="359" rx="10" ry="6" transform="rotate(-24 504 359)" fill="#FFF" opacity="0.86"/>
+  <text x="517" y="468" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="2" fill="#6E6A63">02 · EDISON GOLD</text>
+
+  <!-- Compartment 3: Metallic Baroque -->
+  <g transform="translate(282, 610)">
+    <path d="M -38,-14 C -46,-44 -8,-52 18,-42 C 42,-32 48,4 34,28 C 20,50 -16,46 -32,26 C -46,8 -32,6 -38,-14 Z" fill="url(#pC)"/>
+    <ellipse cx="-10" cy="-18" rx="12" ry="6" transform="rotate(-20 -10 -18)" fill="#FFF" opacity="0.72"/>
+  </g>
+  <text x="282" y="704" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="2" fill="#6E6A63">03 · METALLIC BAROQUE</text>
+
+  <!-- Compartment 4: Matched Strand Swatch -->
+  <g transform="translate(517, 610)">
+    <circle cx="-42" cy="0" r="15" fill="url(#pA)"/>
+    <circle cx="-14" cy="0" r="16" fill="url(#pA)"/>
+    <circle cx="15" cy="0" r="16" fill="url(#pA)"/>
+    <circle cx="43" cy="0" r="15" fill="url(#pA)"/>
+  </g>
+  <text x="517" y="704" text-anchor="middle" font-family="Inter, sans-serif" font-size="11" letter-spacing="2" fill="#6E6A63">04 · STRAND SWATCH</text>
+
+  <!-- Calibration footer -->
+  <text x="400" y="772" text-anchor="middle" font-family="Inter, sans-serif" font-size="10" letter-spacing="2.5" fill="#9A8465">PHYSICAL DAYLIGHT BENCHMARK · CREDITABLE TOWARD FIRST BULK WIRE</text>
+</svg>

@@ -1,0 +1,198 @@
+{
+  "modules": [
+    { "id": "hero", "type": "hero", "labelZh": "首页首屏（自然光大图/视频）", "enabled": true },
+    { "id": "proofStrip", "type": "proofStrip", "labelZh": "源头实力数据条", "enabled": true },
+    { "id": "collections", "type": "collections", "labelZh": "核心品系橱窗", "enabled": true },
+    { "id": "daylightStandard", "type": "daylightStandard", "labelZh": "自然光零修图承诺专区", "enabled": true },
+    { "id": "featuredLots", "type": "featuredLots", "labelZh": "精选可预约批次", "enabled": true },
+    { "id": "sampleKitBanner", "type": "sampleKitBanner", "labelZh": "付费分级样品参考盒专区", "enabled": true },
+    { "id": "wholesaleProcess", "type": "wholesaleProcess", "labelZh": "银行电汇与实拍验货流程", "enabled": true },
+    { "id": "privateViewingCta", "type": "privateViewingCta", "labelZh": "预约视频挑珠与询盘入口", "enabled": true }
+  ],
+  "hero": {
+    "eyebrow": "SHANXIAHU, ZHUJI · DIRECT SOURCE FINE PEARL WHOLESALE",
+    "headline": "Freshwater Pearls Seen Only in Honest Natural Light.",
+    "subheadline": "Curated directly from the sorting tables of Shanxiahu for fine jewelry ateliers and luxury houses worldwide. Every lot is filmed unretouched in daylight and verified one-on-one before bank wire settlement.",
+    "primaryCtaLabel": "Explore Wholesale Lots",
+    "primaryCtaTo": "/catalog",
+    "secondaryCtaLabel": "Request Daylight Viewing",
+    "secondaryCtaTo": "/contact",
+    "media": {
+      "type": "image",
+      "url": "/media/hero-daylight.svg",
+      "alt": "Natural window daylight over curated Edison freshwater pearls on pale linen at the Lumilake sorting table in Shanxiahu",
+      "caption": "Morning window light · 11–15mm Shanxiahu Edison selection on unbleached Belgian linen"
+    },
+    "daylightNote": "Shot exclusively in natural window daylight · Zero color grading · Exact-lot video approval prior to T/T wire"
+  },
+  "proofStrip": {
+    "items": [
+      {
+        "metric": "Direct Source",
+        "label": "Shanxiahu Sorting Tables",
+        "detail": "First-hand access to Zhuji’s top harvests with zero regional brokerage layers."
+      },
+      {
+        "metric": "100% Daylight",
+        "label": "Unretouched Verification",
+        "detail": "Natural window-light video of your exact lot alongside a caliper before payment."
+      },
+      {
+        "metric": "T/T Wire Only",
+        "label": "Protected Trade Protocol",
+        "detail": "Official Proforma Invoice, 72-hour lot reservation, and final sale certainty."
+      },
+      {
+        "metric": "Insured Air",
+        "label": "Global Door-to-Door",
+        "detail": "Full-value insured DHL, FedEx Priority, or specialized armored jewelry courier."
+      }
+    ]
+  },
+  "collections": {
+    "eyebrow": "CURATED TRADE ARCHIVE",
+    "title": "Four Signature Pillars of Shanxiahu.",
+    "subtitle": "Sorted by hand under diffused north light for mirror luster, deep nacre, and natural overtone consistency. Trade pricing is shared privately upon lot inquiry.",
+    "items": [
+      {
+        "id": "col-edison",
+        "categoryKey": "edison",
+        "title": "Edison Nucleated Rounds",
+        "subtitle": "Mirror-luster 11–15mm spheres in cool silver-white, rose-blush, champagne, and deep metallic bronze.",
+        "sizeRange": "11.0 – 15.5 mm",
+        "media": {
+          "type": "image",
+          "url": "/media/edison-rounds.svg",
+          "alt": "Natural light Edison round freshwater pearls on linen"
+        }
+      },
+      {
+        "id": "col-baroque",
+        "categoryKey": "baroque",
+        "title": "Metallic Baroque & Keshi",
+        "subtitle": "Sculptural organic forms prized by avant-garde jewelers for intense peacock, violet, and gold orient.",
+        "sizeRange": "12.0 – 26.0 mm",
+        "media": {
+          "type": "image",
+          "url": "/media/baroque-keshi.svg",
+          "alt": "Metallic baroque and keshi freshwater pearls in natural light"
+        }
+      },
+      {
+        "id": "col-strands",
+        "categoryKey": "strands",
+        "title": "Matched Fine Strands",
+        "subtitle": "Graduated and uniform 16-inch temporary strands calibrated for seamless overtone and clean drilling.",
+        "sizeRange": "7.5 – 14.0 mm",
+        "media": {
+          "type": "image",
+          "url": "/media/matched-strands.svg",
+          "alt": "Graduated matched freshwater pearl strands on raw silk linen"
+        }
+      },
+      {
+        "id": "col-pairs",
+        "categoryKey": "pairs",
+        "title": "Precision Designer Pairs",
+        "subtitle": "Earring and cufflink pairs matched within ±0.2mm in diameter, symmetry, and skin complexion.",
+        "sizeRange": "10.0 – 15.0 mm",
+        "media": {
+          "type": "image",
+          "url": "/media/designer-pairs.svg",
+          "alt": "Matched fine jewelry freshwater pearl pairs on limestone"
+        }
+      }
+    ]
+  },
+  "daylightStandard": {
+    "eyebrow": "THE LUMILAKE DAYLIGHT PROTOCOL",
+    "title": "Why We Refuse Studio Flash and Heavy Retouching.",
+    "lead": "Artificial studio lighting creates false mirror contrast and hides subtle growth rings until a parcel lands on your bench.",
+    "body": [
+      "Every photograph and inspection video from LUMILAKE is captured beside a natural daylight window on matte linen or travertine stone. We never boost saturation, airbrush surface character, or use tinted studio bulbs.",
+      "When you request a wholesale lot, we film the exact pearls reserved for your order—rolling each piece slowly beside a brass millimeter gauge—so your bench receives precisely what you approved on screen."
+    ],
+    "bullets": [
+      {
+        "title": "True Orient & Overtone",
+        "description": "See authentic rose, silver, champagne, and peacock undertones under balanced natural light."
+      },
+      {
+        "title": "Honest Surface Disclosure",
+        "description": "Natural pinpoints or subtle growth textures are shown clearly so you can plan exact mounting angles."
+      },
+      {
+        "title": "Live WhatsApp / Zoom Selection",
+        "description": "For bespoke or high-value allocations, join our Shanxiahu sorting table live in real time."
+      }
+    ],
+    "primaryMedia": {
+      "type": "image",
+      "url": "/media/shanxiahu-origin.svg",
+      "alt": "Shanxiahu sorting table in soft natural window daylight",
+      "caption": "Diffused natural daylight inspection at our Shanxiahu sorting table"
+    },
+    "secondaryMedia": {
+      "type": "image",
+      "url": "/media/edison-rounds.svg",
+      "alt": "Close-up natural daylight Edison pearls",
+      "caption": "Unretouched luster & overtone reference"
+    }
+  },
+  "featuredLots": {
+    "eyebrow": "CURRENT ALLOCATIONS",
+    "title": "Selected Lots Available for Private Viewing.",
+    "subtitle": "Add any lot to your Inquiry Brief to receive private FOB trade pricing and a fresh natural-light video of currently available stock."
+  },
+  "sampleKitBanner": {
+    "eyebrow": "FOR NEW TRADE PARTNERS",
+    "title": "The Curated Grading Reference Sample Kit.",
+    "description": "Before committing to a major wholesale wire, examine LUMILAKE’s exact luster grades, nacre depth, and surface honesty in your own studio light. Our archival reference kit ships worldwide via insured air courier.",
+    "highlights": [
+      "Includes representative specimens across AAAA Mirror Round, Edison Gold, Metallic Baroque, and Strand Swatches",
+      "Filmed in natural daylight and approved by you prior to T/T wire settlement",
+      "100% of the Sample Kit value may be credited toward your first qualifying bulk allocation"
+    ],
+    "ctaLabel": "Inspect Reference Sample Kit",
+    "lotId": "lot-sample-kit-01",
+    "media": {
+      "type": "image",
+      "url": "/media/sample-kit.svg",
+      "alt": "Lumilake linen-bound pearl grading reference sample kit"
+    }
+  },
+  "wholesaleProcess": {
+    "eyebrow": "TRANSPARENT TRADE SETTLEMENT",
+    "title": "Built for Certainty. Settled via Bank Wire.",
+    "subtitle": "Because our clients verify every single lot in natural daylight prior to transfer, we operate cleanly without middlemen, credit card surcharges, or unnecessary returns.",
+    "steps": [
+      {
+        "stepNumber": "01",
+        "title": "Submit Your Lot Brief",
+        "description": "Select lots from our archive or specify your target mm size, overtone, drilling, and quantity. We respond with private trade quotes."
+      },
+      {
+        "stepNumber": "02",
+        "title": "Exact-Lot Daylight Video",
+        "description": "We film the exact pearls allocated to your order under natural window light with a millimeter caliper—or host a live selection call."
+      },
+      {
+        "stepNumber": "03",
+        "title": "Proforma Invoice & T/T Wire",
+        "description": "Once you approve the video, we issue an official Proforma Invoice and reserve your exact lot for 72 hours pending SWIFT bank transfer."
+      },
+      {
+        "stepNumber": "04",
+        "title": "Insured Dispatch & Finality",
+        "description": "Upon wire clearance, your approved lot is sealed on camera, certified if requested (GIA/NGTC), and dispatched via full-value insured air freight."
+      }
+    ]
+  },
+  "privateViewingCta": {
+    "eyebrow": "BESPOKE SOURCING FROM SHANXIAHU",
+    "title": "Looking for a Specific Size, Colorway, or Matched Production Run?",
+    "description": "Share your jewelry collection brief with our Shanxiahu desk. We sort directly from primary harvests and prepare tailored daylight lot videos within 24 hours.",
+    "primaryButton": "Open Wholesale Inquiry",
+    "secondaryButton": "Read Bank Wire & Trade Terms"
+  }
+}

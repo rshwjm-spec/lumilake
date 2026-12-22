@@ -1,0 +1,179 @@
+{
+  "grading": {
+    "eyebrow": "GRADING & DAYLIGHT METHODOLOGY",
+    "title": "Honest Standards, Verified Without Filters.",
+    "subtitle": "Freshwater pearl grading is not universally standardized across dealers. At LUMILAKE, our grading language is grounded in physical daylight benchmarks so every atelier knows exactly what a grade represents.",
+    "philosophyTitle": "The Five-Point Natural Daylight Inspection",
+    "philosophyText": "Rather than quoting inflated marketing labels under spotlight boxes, our sorters evaluate every pearl beside a diffused north-facing window in Shanxiahu. We grade luster sharpness first, followed by overtone harmony, natural surface cleanliness, shape symmetry, and nacre integrity.",
+    "daylightSpecs": [
+      { "label": "Lighting Standard", "value": "Natural Diffused Window Daylight (5500K–6500K Equivalent)" },
+      { "label": "Backdrop Surface", "value": "Matte Unbleached Belgian Linen & Neutral Travertine" },
+      { "label": "Post-Processing Policy", "value": "Zero Saturation Boost · Zero Blemish Airbrushing" },
+      { "label": "Measurement Proof", "value": "Digital or Brass Millimeter Caliper Shown in Video Frame" }
+    ],
+    "tiers": [
+      {
+        "code": "AAAA",
+        "name": "Mirror Atelier Grade",
+        "lusterDesc": "Crisp, liquid-mirror reflection where window frames read distinctly on the pearl surface with vivid secondary orient.",
+        "surfaceDesc": "95%+ clean visual skin to the naked eye; any microscopic natural character is isolated to a single discreet drill point.",
+        "shapeDesc": "True spherical round (≤2% deviation) or perfectly symmetrical drops.",
+        "idealFor": "High-jewelry solitaires, flagship bridal strands, and centerpiece earrings.",
+        "media": {
+          "type": "image",
+          "url": "/media/edison-rounds.svg",
+          "alt": "AAAA mirror grade Edison pearls"
+        }
+      },
+      {
+        "code": "AAA+",
+        "name": "Fine Studio Grade",
+        "lusterDesc": "Bright, sharp natural sheen with strong depth and rich untreated color saturation.",
+        "surfaceDesc": "88–94% clean presentation hemisphere; light organic growth pinpoints easily concealed by standard fine settings.",
+        "shapeDesc": "Fine round to subtle near-round.",
+        "idealFor": "Core 18k/14k fine jewelry lines, graduated necklaces, and daily luxury capsules.",
+        "media": {
+          "type": "image",
+          "url": "/media/matched-strands.svg",
+          "alt": "AAA+ fine studio pearl strands"
+        }
+      },
+      {
+        "code": "METALLIC",
+        "name": "Sculptural Baroque & Keshi",
+        "lusterDesc": "Intense metallic, almost iridescent orient flashing peacock, lavender, champagne, or rose-gold as the pearl turns.",
+        "surfaceDesc": "Celebrates organic ridges, flame tails, and sculptural fluidity with clean luminous focal planes.",
+        "shapeDesc": "One-of-a-kind organic silhouettes hand-selected individually via numbered video grids.",
+        "idealFor": "Independent avant-garde designers, bespoke pendants, and gallery pieces.",
+        "media": {
+          "type": "image",
+          "url": "/media/baroque-keshi.svg",
+          "alt": "Sculptural metallic baroque freshwater pearls"
+        }
+      }
+    ],
+    "labNoteTitle": "Optional Independent Laboratory Certification",
+    "labNoteBody": "For high-value Edison allocations or strands requiring institutional documentation, LUMILAKE arranges official Pearl Identification & Natural Color certificates from NGTC (National Gemstone Testing Center) or GIA at transparent third-party lab cost prior to international dispatch."
+  },
+  "terms": {
+    "eyebrow": "WHOLESALE TRADE PROTOCOL",
+    "title": "Trade Terms & Bank Wire Settlement",
+    "subtitle": "Clear, institutional B2B terms designed to protect product authenticity, keep pricing directly at source level, and eliminate post-delivery ambiguity.",
+    "bannerHighlight": "LUMILAKE operates exclusively via Bank Wire Transfer (T/T SWIFT). Every parcel is verified by you through unretouched natural-light video before any transfer is initiated.",
+    "sections": [
+      {
+        "id": "payment",
+        "number": "01",
+        "title": "Settlement Exclusively via Bank Wire (T/T SWIFT)",
+        "summary": "No credit cards, PayPal, or third-party retail checkout.",
+        "paragraphs": [
+          "All wholesale allocations and Curated Grading Sample Kits are settled strictly via corporate Bank Wire Transfer (T/T via SWIFT) in USD, EUR, or HKD upon issuance of an official LUMILAKE Proforma Invoice (PI).",
+          "By operating exclusively via direct bank transfer, we avoid retail payment gateway fees and chargeback friction—passing direct Shanxiahu source value directly to professional jewelry buyers."
+        ]
+      },
+      {
+        "id": "verification",
+        "number": "02",
+        "title": "Pre-Wire Natural Daylight Video Sign-Off",
+        "summary": "You inspect the exact pearls assigned to your order before paying.",
+        "paragraphs": [
+          "No client is ever asked to wire funds blindly based on catalog imagery. Prior to issuing a final Proforma Invoice, LUMILAKE films the exact pearls, pairs, or strands reserved for your order under natural daylight alongside a millimeter measurement gauge.",
+          "Upon your written confirmation via email or WhatsApp ('Approved for PI'), your exact lot is physically sealed and held exclusively for 72 hours awaiting bank wire transmission receipt (MT103 / wire slip)."
+        ]
+      },
+      {
+        "id": "finality",
+        "number": "03",
+        "title": "Inspection Finality & Zero Unnecessary Returns Policy",
+        "summary": "Approved lots are final sale; objective transit damage or specification error is fully protected.",
+        "paragraphs": [
+          "Because every lot is individually inspected and approved by the buyer via unretouched natural-light video (with optional third-party NGTC/GIA certification available prior to shipping), all approved wholesale orders are Final Sale. We do not accept subjective returns, exchanges for preference, or change-of-mind cancellations once a lot has been approved and dispatched.",
+          "LUMILAKE stands firmly behind the integrity of our quality. In the rare event of documented transit loss/damage (covered by full-value shipping insurance) or an objective variance from the signed Proforma Invoice (e.g., incorrect drilling bore or wrong lot code), notify us within 48 hours of insured courier delivery with unboxing documentation for immediate resolution."
+        ]
+      },
+      {
+        "id": "mov",
+        "number": "04",
+        "title": "Minimum Order Value & Custom Drilling",
+        "summary": "Structured for serious ateliers while welcoming first-time evaluation via our Sample Kit.",
+        "paragraphs": [
+          "Standard wholesale allocations carry a Minimum Order Value (MOV) of USD $1,500 per shipment. First-time partners wishing to verify our luster and surface grading in person may begin with our paid Curated Grading Reference Sample Kit (settled via T/T, 100% creditable toward your first bulk order of USD $5,000+).",
+          "Custom half-drilling or full-drilling is completed after wire clearance in 1–3 business days to your exact millimeter bore specification."
+        ]
+      },
+      {
+        "id": "logistics",
+        "number": "05",
+        "title": "Global Insured Air Freight & Customs",
+        "summary": "Tracked door-to-door delivery to Europe, North America, Japan, Australia, and the Middle East.",
+        "paragraphs": [
+          "Orders are photographed during tamper-evident sealing and dispatched via DHL Express, FedEx International Priority, or specialized armored jewelry courier (Ferrari / Malca-Amit / Brink's) for high-value consignments.",
+          "Commercial Invoices and Packing Lists are prepared accurately to match your wired Proforma Invoice. Destination import duties, VAT, and local customs brokerage remain the responsibility of the importing buyer."
+        ]
+      }
+    ],
+    "bankWireBox": {
+      "title": "Official Wire Transfer Governance",
+      "note": "To protect against email spoofing, full corporate SWIFT banking coordinates are issued solely on your signed PDF Proforma Invoice and cross-verified via our official WhatsApp Business line.",
+      "items": [
+        { "label": "Accepted Settlement", "value": "T/T Bank Wire Transfer (SWIFT) Only" },
+        { "label": "Settlement Currencies", "value": "USD · EUR · HKD" },
+        { "label": "Lot Reservation Hold", "value": "72 Hours from Proforma Invoice Issuance" },
+        { "label": "Processing Lead Time", "value": "1–3 Business Days after Wire Clearance (Drilling & Sealing)" }
+      ]
+    }
+  },
+  "origin": {
+    "eyebrow": "SHANXIAHU, ZHUJI · ZHEJIANG",
+    "title": "At the Quiet Source of the World’s Finest Freshwater Pearls.",
+    "subtitle": "More than 70% of the world’s freshwater pearls pass through Shanxiahu—yet very few overseas designers ever gain unfiltered access to the top-percentile lots before they are marked up across international hubs.",
+    "heroMedia": {
+      "type": "image",
+      "url": "/media/shanxiahu-origin.svg",
+      "alt": "Misty Shanxiahu lake view from the Lumilake natural-light pearl sorting room",
+      "caption": "Morning light at our Shanxiahu sorting table, Zhuji"
+    },
+    "storyBlocks": [
+      {
+        "heading": "Why Shanxiahu Matters Today",
+        "body": "Modern Shanxiahu bead-nucleated freshwater cultivation—led by Edison and high-metallic harvests—has transformed freshwater pearls into genuine fine-jewelry rivals to saltwater South Sea and Akoya varieties, offering extraordinary natural color palettes and thick, resilient nacre."
+      },
+      {
+        "heading": "Curated by Hand, Never Commodity Bulk",
+        "body": "We do not operate as a mass-volume marketplace vendor. LUMILAKE focuses exclusively on the top tier of each harvest: sorting thousands of raw pearls under natural daylight to assemble clean, high-luster parcels, precision-matched earring pairs, and sculptural baroques worthy of fine precious-metal settings."
+      },
+      {
+        "heading": "Built for Long-Term Atelier Partnerships",
+        "body": "Our goal is not a one-time transaction—it is becoming your trusted eyes and hands in Shanxiahu. Because we guarantee our quality honestly upfront through real daylight video, our partners reorder season after season with quiet confidence."
+      }
+    ],
+    "atelierGallery": [
+      {
+        "type": "image",
+        "url": "/media/hero-daylight.svg",
+        "alt": "Natural light selection of Edison rounds",
+        "caption": "Window-lit morning sorting on unbleached linen"
+      },
+      {
+        "type": "image",
+        "url": "/media/baroque-keshi.svg",
+        "alt": "Sculptural baroque pearl selection",
+        "caption": "Individual orientation grading for bespoke baroques"
+      },
+      {
+        "type": "image",
+        "url": "/media/sample-kit.svg",
+        "alt": "Grading reference sample box",
+        "caption": "Physical grading benchmarks prepared for new overseas studios"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "PRIVATE TRADE DESK",
+    "title": "Submit Your Wholesale Brief or Book a Daylight Viewing.",
+    "subtitle": "Share the lots you have selected—or describe your custom project specifications. Our Shanxiahu desk will reply within 12–24 business hours with private FOB pricing and fresh unretouched natural-light video.",
+    "formTitle": "Wholesale Inquiry & Lot Reservation Brief",
+    "formSubtitle": "Your inquiry generates a clean structured brief ready for email or direct WhatsApp transmission to our sorting desk.",
+    "privacyNote": "LUMILAKE serves verified jewelry brands, independent designers, and trade buyers. All inquiries and pricing remain strictly confidential."
+  }
+}

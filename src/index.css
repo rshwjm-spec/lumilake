@@ -1,0 +1,64 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+
+  --color-alabaster: #F7F5F0;
+  --color-limestone: #EBE6DC;
+  --color-sand: #DDD6C8;
+  --color-obsidian: #1C1B19;
+  --color-charcoal: #3A3732;
+  --color-slate-warm: #6E6A63;
+  --color-champagne: #9A8465;
+  --color-champagne-dark: #7B674B;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-alabaster);
+    color: var(--color-obsidian);
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Subtle organic shimmer for natural-light editorial imagery */
+@keyframes slow-drift {
+  0% {
+    transform: scale(1.0);
+  }
+  50% {
+    transform: scale(1.035);
+  }
+  100% {
+    transform: scale(1.0);
+  }
+}
+
+.animate-slow-drift {
+  animation: slow-drift 22s ease-in-out infinite;
+}
+
+/* Refined minimal scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #F7F5F0;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #C9C1B3;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #9A8465;
+}

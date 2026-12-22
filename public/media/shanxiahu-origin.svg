@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" width="1200" height="900">
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#E8E4DC"/>
+      <stop offset="55%" stop-color="#DDD8CE"/>
+      <stop offset="100%" stop-color="#CFC8BB"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#C7C2B8"/>
+      <stop offset="100%" stop-color="#AFA89C"/>
+    </linearGradient>
+    <linearGradient id="table" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4F1EA"/>
+      <stop offset="100%" stop-color="#E2DACB"/>
+    </linearGradient>
+    <radialGradient id="p" cx="35%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF"/><stop offset="30%" stop-color="#F8F4ED"/>
+      <stop offset="68%" stop-color="#DED5C8"/><stop offset="100%" stop-color="#A69A8A"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Misty Shanxiahu Lake view through atelier window -->
+  <rect width="1200" height="540" fill="url(#sky)"/>
+  <!-- Distant soft Zhejiang hills -->
+  <path d="M 0 310 Q 220 230 460 280 T 940 265 T 1200 295 L 1200 540 L 0 540 Z" fill="#C9C3B8" opacity="0.55"/>
+  <path d="M 0 360 Q 300 295 620 340 T 1200 325 L 1200 540 L 0 540 Z" fill="#BDB7AB" opacity="0.5"/>
+  <!-- Still lake water -->
+  <rect y="375" width="1200" height="175" fill="url(#water)"/>
+  <line x1="160" y1="425" x2="460" y2="425" stroke="#F4F1EA" stroke-opacity="0.45" stroke-width="1.5"/>
+  <line x1="680" y1="455" x2="1040" y2="455" stroke="#F4F1EA" stroke-opacity="0.38" stroke-width="1.5"/>
+
+  <!-- Minimalist wooden atelier window mullions -->
+  <rect x="0" y="0" width="60" height="540" fill="#D5CCB9"/>
+  <rect x="1140" y="0" width="60" height="540" fill="#D5CCB9"/>
+  <rect x="594" y="0" width="12" height="540" fill="#C4B9A5"/>
+  <rect x="0" y="520" width="1200" height="24" fill="#BFB39E"/>
+
+  <!-- Foreground sorting table in natural window light -->
+  <rect y="544" width="1200" height="356" fill="url(#table)"/>
+  <polygon points="80,544 1120,544 1200,900 0,900" fill="#FFFDF8" opacity="0.28"/>
+
+  <!-- Matte sorting tray -->
+  <rect x="270" y="605" width="660" height="215" rx="6" fill="#FAF8F4" stroke="#CFC6B7" stroke-width="1.5"/>
+  <g>
+    <circle cx="420" cy="705" r="24" fill="url(#p)"/>
+    <circle cx="485" cy="725" r="28" fill="url(#p)"/>
+    <circle cx="555" cy="692" r="26" fill="url(#p)"/>
+    <circle cx="628" cy="718" r="30" fill="url(#p)"/>
+    <circle cx="705" cy="700" r="25" fill="url(#p)"/>
+    <circle cx="768" cy="728" r="22" fill="url(#p)"/>
+  </g>
+
+  <text x="600" y="864" text-anchor="middle" font-family="Inter, sans-serif" font-size="12" letter-spacing="4" fill="#7B674B">SHANXIAHU · ZHUJI, ZHEJIANG · DIRECT SOURCE SORTING ATELIER</text>
+</svg>

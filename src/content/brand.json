@@ -1,0 +1,26 @@
+{
+  "name": "LUMILAKE",
+  "tagline": "Shanxiahu Freshwater Pearls · Private Wholesale Atelier",
+  "originLabel": "Direct from Shanxiahu, Zhuji · Zhejiang",
+  "announcementBar": "PRIVATE B2B WHOLESALE ONLY · UNRETOUCHED NATURAL DAYLIGHT VERIFICATION · SETTLEMENT EXCLUSIVELY VIA T/T BANK WIRE",
+  "showAnnouncementBar": true,
+  "hideAllPrices": true,
+  "priceHiddenLabel": "Price on Request — Trade Quote Only",
+  "contact": {
+    "email": "trade@lumilake.com",
+    "whatsappNumber": "8613800000000",
+    "whatsappDisplay": "+86 138 0000 0000",
+    "wechatId": "LUMILAKE_TRADE",
+    "address": "East Pearl Sorting Quarter, Shanxiahu Town, Zhuji, Zhejiang, China",
+    "businessHours": "Monday – Saturday · 09:00 – 19:00 (GMT+8)",
+    "responseSla": "Personal lot videos & Proforma Invoices within 12–24 business hours."
+  },
+  "bankWireSummary": {
+    "methodLabel": "Bank Wire Transfer (T/T SWIFT) Exclusively",
+    "currencies": "USD / EUR / HKD",
+    "minimumOrderValue": "USD $1,500 (Excluding Curated Grading Sample Kit)",
+    "lotHoldHours": "72 Hours upon Video Sign-Off & Proforma Invoice",
+    "inspectionPromise": "Every pearl lot is filmed in unretouched natural daylight before wire transfer."
+  },
+  "footerNote": "LUMILAKE supplies independent fine jewelry ateliers, bespoke houses, and luxury buyers worldwide directly from Shanxiahu, Zhuji."
+}

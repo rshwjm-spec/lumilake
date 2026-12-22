@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F2EFE8"/>
+      <stop offset="100%" stop-color="#E2DACB"/>
+    </linearGradient>
+    <radialGradient id="w" cx="34%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="22%" stop-color="#FAF7F2"/>
+      <stop offset="56%" stop-color="#E7E0D5"/>
+      <stop offset="84%" stop-color="#C8BEB0"/>
+      <stop offset="100%" stop-color="#9E9384"/>
+    </radialGradient>
+    <radialGradient id="r" cx="34%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#FFFDFB"/>
+      <stop offset="25%" stop-color="#F6E9E4"/>
+      <stop offset="58%" stop-color="#DBBEB6"/>
+      <stop offset="86%" stop-color="#B69890"/>
+      <stop offset="100%" stop-color="#8B6F68"/>
+    </radialGradient>
+    <radialGradient id="c" cx="35%" cy="28%" r="66%">
+      <stop offset="0%" stop-color="#FFFDF5"/>
+      <stop offset="25%" stop-color="#F3E5C8"/>
+      <stop offset="58%" stop-color="#D2B688"/>
+      <stop offset="86%" stop-color="#A68859"/>
+      <stop offset="100%" stop-color="#7B6139"/>
+    </radialGradient>
+    <filter id="s" x="-30%" y="-30%" width="180%" height="180%"><feGaussianBlur stdDeviation="14"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <polygon points="0,0 520,0 240,1000 0,1000" fill="#FFFDF8" opacity="0.34"/>
+  <rect x="64" y="64" width="672" height="872" fill="none" stroke="#C8BEAE" stroke-width="1"/>
+
+  <g fill="#5B5042" opacity="0.22" filter="url(#s)">
+    <ellipse cx="425" cy="495" rx="115" ry="76"/>
+    <ellipse cx="275" cy="340" rx="82" ry="54"/>
+    <ellipse cx="535" cy="655" rx="86" ry="56"/>
+    <ellipse cx="290" cy="675" rx="70" ry="46"/>
+  </g>
+
+  <g transform="translate(400, 460)">
+    <circle r="112" fill="url(#w)"/>
+    <ellipse cx="-34" cy="-40" rx="28" ry="17" transform="rotate(-24 -34 -40)" fill="#FFFFFF" opacity="0.9"/>
+  </g>
+  <g transform="translate(255, 315)">
+    <circle r="78" fill="url(#r)"/>
+    <ellipse cx="-24" cy="-28" rx="19" ry="12" transform="rotate(-24 -24 -28)" fill="#FFFFFF" opacity="0.86"/>
+  </g>
+  <g transform="translate(515, 625)">
+    <circle r="84" fill="url(#c)"/>
+    <ellipse cx="-26" cy="-30" rx="21" ry="13" transform="rotate(-24 -26 -30)" fill="#FFFDF8" opacity="0.86"/>
+  </g>
+  <g transform="translate(275, 648)">
+    <circle r="66" fill="url(#w)"/>
+    <ellipse cx="-20" cy="-24" rx="16" ry="10" transform="rotate(-24 -20 -24)" fill="#FFFFFF" opacity="0.88"/>
+  </g>
+
+  <text x="96" y="888" font-family="Inter, sans-serif" font-size="13" letter-spacing="3.5" fill="#7B674B">EDISON NUCLEATED ROUNDS · 11–15MM · NATURAL DAYLIGHT</text>
+</svg>

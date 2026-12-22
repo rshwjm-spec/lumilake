@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" width="800" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ECE7DC"/>
+      <stop offset="100%" stop-color="#D8CFC0"/>
+    </linearGradient>
+    <radialGradient id="baroque1" cx="35%" cy="28%" r="72%">
+      <stop offset="0%" stop-color="#FFFDFB"/>
+      <stop offset="22%" stop-color="#E7DEF0"/>
+      <stop offset="48%" stop-color="#A8B5AE"/>
+      <stop offset="76%" stop-color="#6B6D78"/>
+      <stop offset="100%" stop-color="#3E3C46"/>
+    </radialGradient>
+    <radialGradient id="baroque2" cx="36%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="25%" stop-color="#F2DFC6"/>
+      <stop offset="56%" stop-color="#C9A882"/>
+      <stop offset="84%" stop-color="#8F7054"/>
+      <stop offset="100%" stop-color="#5E4634"/>
+    </radialGradient>
+    <radialGradient id="baroque3" cx="34%" cy="26%" r="70%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="24%" stop-color="#EFEAF4"/>
+      <stop offset="56%" stop-color="#CBBDD4"/>
+      <stop offset="84%" stop-color="#9685A3"/>
+      <stop offset="100%" stop-color="#685A75"/>
+    </radialGradient>
+    <filter id="s" x="-30%" y="-30%" width="180%" height="180%"><feGaussianBlur stdDeviation="16"/></filter>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+  <rect x="64" y="64" width="672" height="872" fill="none" stroke="#BFB5A4" stroke-width="1"/>
+
+  <g fill="#4F463B" opacity="0.22" filter="url(#s)">
+    <ellipse cx="425" cy="480" rx="135" ry="95"/>
+    <ellipse cx="290" cy="685" rx="90" ry="62"/>
+    <ellipse cx="525" cy="305" rx="85" ry="56"/>
+  </g>
+
+  <!-- Sculptural Baroque Silhouette 1 (Metallic Peacock-Lavender) -->
+  <g transform="translate(405, 450)">
+    <path d="M -98,-40 C -118,-105 -32,-138 35,-118 C 98,-98 134,-32 114,42 C 96,108 18,136 -54,112 C -116,90 -82,18 -98,-40 Z" fill="url(#baroque1)"/>
+    <ellipse cx="-32" cy="-52" rx="34" ry="18" transform="rotate(-18 -32 -52)" fill="#FFFFFF" opacity="0.72"/>
+    <path d="M -45,25 Q 10,48 58,12" fill="none" stroke="#FFFDF8" stroke-opacity="0.26" stroke-width="6" stroke-linecap="round"/>
+  </g>
+
+  <!-- Sculptural Baroque Silhouette 2 (Warm Champagne Metallic) -->
+  <g transform="translate(275, 655)">
+    <path d="M -72,-18 C -86,-72 -14,-96 42,-78 C 94,-60 98,12 72,56 C 46,98 -28,96 -64,58 C -92,28 -60,24 -72,-18 Z" fill="url(#baroque2)"/>
+    <ellipse cx="-18" cy="-32" rx="22" ry="12" transform="rotate(-22 -18 -32)" fill="#FFFDF8" opacity="0.8"/>
+  </g>
+
+  <!-- Sculptural Keshi Petal Silhouette 3 -->
+  <g transform="translate(515, 285)">
+    <path d="M -68,-12 C -74,-58 -8,-84 44,-62 C 88,-42 94,18 58,52 C 26,82 -38,72 -62,36 C -78,12 -64,18 -68,-12 Z" fill="url(#baroque3)"/>
+    <ellipse cx="-18" cy="-26" rx="20" ry="11" transform="rotate(-24 -18 -26)" fill="#FFFFFF" opacity="0.82"/>
+  </g>
+
+  <text x="96" y="888" font-family="Inter, sans-serif" font-size="13" letter-spacing="3.5" fill="#7B674B">METALLIC BAROQUE &amp; KESHI · UNRETOUCHED ORIENT</text>
+</svg>

@@ -1,0 +1,238 @@
+{
+  "eyebrow": "PRIVATE WHOLESALE ARCHIVE",
+  "title": "Curated Pearl Lots",
+  "subtitle": "All wholesale pricing is confidential and provided directly upon inquiry. Add lots to your Inquiry Brief to receive private FOB quotes and unretouched natural-light verification videos.",
+  "categories": [
+    { "key": "all", "label": "All Allocations" },
+    { "key": "edison", "label": "Edison Rounds" },
+    { "key": "baroque", "label": "Metallic Baroque & Keshi" },
+    { "key": "strands", "label": "Matched Strands" },
+    { "key": "pairs", "label": "Designer Pairs" },
+    { "key": "sample-kit", "label": "Grading Sample Kit" }
+  ],
+  "lots": [
+    {
+      "id": "lot-edison-01",
+      "lotCode": "LL-ED-135W",
+      "title": "13–14.5mm AAAA Mirror Silver-White Edison Rounds",
+      "category": "edison",
+      "categoryLabel": "Edison Rounds",
+      "featured": true,
+      "inStock": true,
+      "shortDescription": "Exceptionally sharp mirror luster with cool silver-rose orient. Hand-selected top 2% from primary Shanxiahu bead-nucleated harvests.",
+      "fullDescription": "Curated for high-jewelry pendants, solitaires, and statement rings. Each sphere exhibits crisp window-reflection sharpness under overcast natural daylight, heavy nacre thickness, and 95%+ clean visual skin. Available undrilled or precision half-drilled to your studio’s pin specification.",
+      "specs": {
+        "sizeMm": "13.0 – 14.5 mm",
+        "shape": "True Round (≤2% spherical deviation)",
+        "luster": "AAAA · Sharp Mirror Reflection",
+        "overtone": "Cool Silver-White with Subtle Rose",
+        "surface": "95%+ Clean (Micro-character near drill zone only)",
+        "nacre": "Thick Natural Freshwater Nacre (Bead-Nucleated)",
+        "origin": "Shanxiahu, Zhuji, Zhejiang",
+        "drillingOptions": "Undrilled / Half-Drilled (0.7–1.0mm) / Full-Drilled",
+        "moq": "10 Pieces (Mixed 13–14.5mm) or 1 Curated Parcel",
+        "availableQuantity": "48 Pieces Currently Allocated",
+        "certification": "Optional NGTC / GIA Pearl Identification at Cost"
+      },
+      "showPriceOverride": false,
+      "indicativePriceNote": "Private FOB USD Tier — Quoted Upon Lot Brief",
+      "verificationNote": "Before wire settlement, we film all selected pearls rolling slowly in north window daylight next to a brass caliper and neutral calibration card.",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/edison-rounds.svg",
+          "alt": "13-14.5mm silver-white Edison round pearls in natural daylight",
+          "caption": "Natural morning daylight · Unretouched reflection"
+        },
+        {
+          "type": "image",
+          "url": "/media/hero-daylight.svg",
+          "alt": "Comparison layout of Edison pearls on Belgian linen",
+          "caption": "Overtone comparison on raw unbleached linen"
+        }
+      ]
+    },
+    {
+      "id": "lot-edison-02",
+      "lotCode": "LL-ED-125C",
+      "title": "12–13.5mm Warm Champagne & Rose-Blush Edison Parcel",
+      "category": "edison",
+      "categoryLabel": "Edison Rounds",
+      "featured": true,
+      "inStock": true,
+      "shortDescription": "Natural, untreated champagne-gold and muted rose-blush body colors with satin-mirror sheen favored by European 18k yellow gold ateliers.",
+      "fullDescription": "100% natural, un-dyed color spectrum cultivated in Shanxiahu. These warm neutral tones pair effortlessly with brushed 18k yellow and rose gold settings without looking brassy or artificial. Sorted into harmonious color runs for cohesive capsule collections.",
+      "specs": {
+        "sizeMm": "12.0 – 13.5 mm",
+        "shape": "Round to Near-Round",
+        "luster": "AAA+ to AAAA · High Metallic Sheen",
+        "overtone": "Natural Champagne Gold & Rose-Blush",
+        "surface": "90–95% Clean Face",
+        "nacre": "Heavy Solid Nacre over Bead Nucleus",
+        "origin": "Shanxiahu, Zhuji, Zhejiang",
+        "drillingOptions": "Undrilled / Custom Half-Drill",
+        "moq": "15 Pieces per Colorway",
+        "availableQuantity": "65 Pieces in Current Harvest",
+        "certification": "Natural Color Guaranteed · Optional NGTC/GIA"
+      },
+      "showPriceOverride": false,
+      "indicativePriceNote": "Private FOB USD Tier — Quoted Upon Lot Brief",
+      "verificationNote": "Exact natural-light colorway matching video sent prior to Proforma Invoice issuance.",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/hero-daylight.svg",
+          "alt": "Champagne and rose-blush Edison pearls in natural daylight",
+          "caption": "Natural untreated champagne & rose spectrum"
+        },
+        {
+          "type": "image",
+          "url": "/media/edison-rounds.svg",
+          "alt": "Close-up of luster on natural linen",
+          "caption": "Diffused window light surface view"
+        }
+      ]
+    },
+    {
+      "id": "lot-baroque-01",
+      "lotCode": "LL-BQ-180M",
+      "title": "15–22mm High-Metallic Peacock & Lavender Baroque Lot",
+      "category": "baroque",
+      "categoryLabel": "Metallic Baroque & Keshi",
+      "featured": true,
+      "inStock": true,
+      "shortDescription": "Sculptural organic forms radiating electric violet, peacock green, and warm bronze metallic iridescence under natural daylight.",
+      "fullDescription": "Hand-curated for bespoke one-of-a-kind fine jewelry houses. Every baroque in this allocation is chosen for architectural balance, dramatic natural orient, and vibrant metallic reflection rather than flat chalky nacre. We present individual numbered grids on video so you can hand-pick exact silhouettes.",
+      "specs": {
+        "sizeMm": "15.0 – 22.0 mm (Length)",
+        "shape": "Sculptural Organic Baroque & Flame Forms",
+        "luster": "Ultra-Metallic Iridescent Orient",
+        "overtone": "Peacock Green, Violet-Lavender & Bronze",
+        "surface": "Organic Baroque Texture with Clean Focal Face",
+        "nacre": "Extra-Thick Natural Freshwater Nacre",
+        "origin": "Shanxiahu, Zhuji, Zhejiang",
+        "drillingOptions": "Undrilled / Top-Drilled Pendant / Custom Orientation",
+        "moq": "15 Pieces (Numbered Video Selection Supported)",
+        "availableQuantity": "90+ Curated Silhouettes Available",
+        "certification": "Optional Third-Party Lab Report Available"
+      },
+      "showPriceOverride": false,
+      "indicativePriceNote": "Private FOB USD Tier — Quoted Upon Lot Brief",
+      "verificationNote": "Numbered grid daylight video allows you to cherry-pick exact baroque silhouettes before T/T wire.",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/baroque-keshi.svg",
+          "alt": "Sculptural metallic baroque pearls on warm travertine",
+          "caption": "Natural window light revealing authentic peacock & violet orient"
+        }
+      ]
+    },
+    {
+      "id": "lot-strands-01",
+      "lotCode": "LL-ST-105G",
+      "title": "9.5–12.5mm Graduated Fine Edison Temporary Strands",
+      "category": "strands",
+      "categoryLabel": "Matched Strands",
+      "featured": true,
+      "inStock": true,
+      "shortDescription": "16-inch temporary silk-strung graduated necklaces matched for uniform cool-white orient, crisp luster, and clean drill alignment.",
+      "fullDescription": "Each strand requires sorting hundreds of harvested pearls to achieve seamless diameter progression and identical skin tone from center pearl to clasp ends. Supplied on temporary silk thread ready for your studio’s knotting and precious metal clasps.",
+      "specs": {
+        "sizeMm": "9.5 – 12.5 mm Graduated (16 in / 40.5 cm)",
+        "shape": "Round to Fine Near-Round",
+        "luster": "AAAA / AAA+ Matched Across Full Strand",
+        "overtone": "Alabaster White with Cool Rose-Silver Glow",
+        "surface": "92–95% Clean Visual Uniformity",
+        "nacre": "Dense Bead-Nucleated Freshwater Nacre",
+        "origin": "Shanxiahu, Zhuji, Zhejiang",
+        "drillingOptions": "Full-Drilled (0.8mm Standard Silk Thread Bore)",
+        "moq": "3 Strands (Mixed Sizes Available on Request)",
+        "availableQuantity": "18 Matched Strands Ready for Video Viewing",
+        "certification": "Strand-Level NGTC/GIA Certificate Optional"
+      },
+      "showPriceOverride": false,
+      "indicativePriceNote": "Private FOB USD Tier — Quoted Upon Lot Brief",
+      "verificationNote": "We film each strand laid flat and draped in motion under daylight so you inspect every angle before settlement.",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/matched-strands.svg",
+          "alt": "Two finely matched graduated freshwater pearl strands on raw linen",
+          "caption": "16-inch graduated temporary strands in soft natural light"
+        }
+      ]
+    },
+    {
+      "id": "lot-pairs-01",
+      "lotCode": "LL-PR-130M",
+      "title": "11.5–14mm Precision-Matched Fine Earring Pairs",
+      "category": "pairs",
+      "categoryLabel": "Designer Pairs",
+      "featured": false,
+      "inStock": true,
+      "shortDescription": "Twin pairs calibrated within ±0.2mm in diameter, symmetry, luster sharpness, and natural overtone—saving your bench hours of sorting.",
+      "fullDescription": "Designed specifically for independent fine jewelers producing stud, drop, and architectural earring collections. Choose from cool rose-white, natural champagne gold, or metallic lavender pairs. Half-drilling performed on precision optical jigs upon confirmed order.",
+      "specs": {
+        "sizeMm": "11.5 – 14.0 mm (Matched within ±0.2 mm)",
+        "shape": "True Round or Symmetrical Drop Pairs",
+        "luster": "AAAA Mirror-Matched Left & Right",
+        "overtone": "Rose-White / Warm Champagne / Metallic Lavender",
+        "surface": "95%+ Clean Presentation Hemisphere",
+        "nacre": "Thick Freshwater Nacre",
+        "origin": "Shanxiahu, Zhuji, Zhejiang",
+        "drillingOptions": "Undrilled / Precision Half-Drilled (0.7–0.9mm)",
+        "moq": "5 Matched Pairs",
+        "availableQuantity": "34 Matched Pairs in Vault",
+        "certification": "Optional Lab Report Available"
+      },
+      "showPriceOverride": false,
+      "indicativePriceNote": "Private FOB USD Tier — Quoted Upon Lot Brief",
+      "verificationNote": "Side-by-side daylight rotation video provided for every individual pair prior to wire transfer.",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/designer-pairs.svg",
+          "alt": "Three matched fine jewelry freshwater pearl pairs on limestone",
+          "caption": "Precision diameter & overtone pair matching"
+        }
+      ]
+    },
+    {
+      "id": "lot-sample-kit-01",
+      "lotCode": "LL-KIT-REF",
+      "title": "Curated Grading Reference Sample Kit (New Trade Partners)",
+      "category": "sample-kit",
+      "categoryLabel": "Grading Sample Kit",
+      "featured": true,
+      "inStock": true,
+      "isSampleKit": true,
+      "shortDescription": "An archival linen reference box enabling new overseas ateliers to inspect LUMILAKE’s exact luster grades, nacre quality, and natural colors in hand before bulk wire commitments.",
+      "fullDescription": "Designed to eliminate guesswork for first-time wholesale partners. Each bespoke kit is assembled to match your studio’s aesthetic focus—typically containing representative loose specimens of AAAA Mirror White Edison, Natural Champagne Edison, High-Metallic Baroque, and a Matched Strand Swatch, complete with millimeter notes and daylight grading documentation. Settled via T/T Bank Wire; 100% of the kit value is creditable toward your first qualifying wholesale allocation of USD $5,000+.",
+      "specs": {
+        "sizeMm": "Assorted 9.5 – 18.0 mm Benchmark Specimens",
+        "shape": "Round, Near-Round, Baroque & Strand Swatch",
+        "luster": "Full Reference Spectrum (AAA+ / AAAA / Metallic)",
+        "overtone": "Cool Silver-White, Champagne Gold, Peacock-Lavender",
+        "surface": "Clearly Labeled Clean vs. Light Character Benchmarks",
+        "nacre": "Authentic Shanxiahu Primary Harvest Specimens",
+        "origin": "Shanxiahu, Zhuji, Zhejiang",
+        "drillingOptions": "Undrilled Reference Specimens (Custom Drill on Request)",
+        "moq": "1 Reference Kit per Verified Jewelry Business",
+        "availableQuantity": "Prepared to Order in 48 Hours",
+        "certification": "Includes LUMILAKE Signed Daylight Grading Dossier"
+      },
+      "showPriceOverride": false,
+      "indicativePriceNote": "Paid Trade Sample Kit (T/T Wire) · Creditable Toward First Bulk Order",
+      "verificationNote": "Even your Sample Kit is filmed in natural daylight before wire transfer so you know the exact specimens arriving in your studio.",
+      "media": [
+        {
+          "type": "image",
+          "url": "/media/sample-kit.svg",
+          "alt": "Lumilake linen-bound grading reference sample kit",
+          "caption": "Archival linen grading benchmark box for trade evaluation"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#EFECE4"/>
+      <stop offset="50%" stop-color="#E6E0D4"/>
+      <stop offset="100%" stop-color="#D9D0C0"/>
+    </linearGradient>
+    <linearGradient id="sunwash" x1="0%" y1="0%" x2="80%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF8" stop-opacity="0.72"/>
+      <stop offset="45%" stop-color="#FFFDF8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#B8A994" stop-opacity="0.22"/>
+    </linearGradient>
+    <radialGradient id="pearlWhite" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="22%" stop-color="#FAF7F2"/>
+      <stop offset="55%" stop-color="#E9E2D8"/>
+      <stop offset="82%" stop-color="#CFC6BA"/>
+      <stop offset="100%" stop-color="#ABA093"/>
+    </radialGradient>
+    <radialGradient id="pearlRose" cx="34%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#FFFDFB"/>
+      <stop offset="24%" stop-color="#F6EAE6"/>
+      <stop offset="56%" stop-color="#DFC8C2"/>
+      <stop offset="84%" stop-color="#BDA39D"/>
+      <stop offset="100%" stop-color="#967E78"/>
+    </radialGradient>
+    <radialGradient id="pearlChampagne" cx="36%" cy="30%" r="66%">
+      <stop offset="0%" stop-color="#FFFDF6"/>
+      <stop offset="26%" stop-color="#F2E6CE"/>
+      <stop offset="58%" stop-color="#D5BC93"/>
+      <stop offset="85%" stop-color="#AE9268"/>
+      <stop offset="100%" stop-color="#876D48"/>
+    </radialGradient>
+    <radialGradient id="pearlLavender" cx="35%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="22%" stop-color="#EDE7F0"/>
+      <stop offset="55%" stop-color="#C9BCD0"/>
+      <stop offset="84%" stop-color="#9B8BA6"/>
+      <stop offset="100%" stop-color="#766881"/>
+    </radialGradient>
+    <radialGradient id="pearlPeacock" cx="34%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#F6F2EB"/>
+      <stop offset="18%" stop-color="#A8B0A5"/>
+      <stop offset="48%" stop-color="#6A746E"/>
+      <stop offset="78%" stop-color="#484C4E"/>
+      <stop offset="100%" stop-color="#2D2F32"/>
+    </radialGradient>
+    <filter id="shadowSoft" x="-30%" y="-30%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.035"/></feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="900" fill="url(#bg)"/>
+  <!-- Soft natural window light diagonal bands -->
+  <polygon points="0,0 740,0 440,900 0,900" fill="url(#sunwash)"/>
+  <polygon points="920,0 1320,0 1010,900 620,900" fill="#FFFDF8" opacity="0.22"/>
+
+  <!-- Subtle linen stone slab plane -->
+  <path d="M 520 140 L 1480 140 L 1480 780 L 520 780 Z" fill="#F5F2EB" opacity="0.58"/>
+  <path d="M 520 140 L 1480 140 L 1480 780 L 520 780 Z" fill="none" stroke="#C8BEAE" stroke-width="1"/>
+
+  <!-- Fine atelier brass millimeter calibration rule -->
+  <g stroke="#9A8465" opacity="0.55" transform="translate(640, 710)">
+    <line x1="0" y1="0" x2="480" y2="0" stroke-width="1"/>
+    <line x1="0" y1="-10" x2="0" y2="6" stroke-width="1"/>
+    <line x1="80" y1="-8" x2="80" y2="6" stroke-width="1"/>
+    <line x1="160" y1="-10" x2="160" y2="6" stroke-width="1"/>
+    <line x1="240" y1="-8" x2="240" y2="6" stroke-width="1"/>
+    <line x1="320" y1="-10" x2="320" y2="6" stroke-width="1"/>
+    <line x1="400" y1="-8" x2="400" y2="6" stroke-width="1"/>
+    <line x1="480" y1="-10" x2="480" y2="6" stroke-width="1"/>
+    <text x="0" y="24" font-family="Inter, sans-serif" font-size="11" letter-spacing="3" fill="#7B674B">NATURAL DAYLIGHT PROTOCOL · D65 · SHANXIAHU 10–15MM EDISON SELECTION</text>
+  </g>
+
+  <!-- Organic cast shadows -->
+  <g fill="#5C5245" opacity="0.22" filter="url(#shadowSoft)">
+    <ellipse cx="955" cy="485" rx="95" ry="62"/>
+    <ellipse cx="1165" cy="395" rx="78" ry="52"/>
+    <ellipse cx="785" cy="375" rx="68" ry="44"/>
+    <ellipse cx="1220" cy="560" rx="62" ry="40"/>
+    <ellipse cx="1065" cy="595" rx="54" ry="34"/>
+    <ellipse cx="835" cy="575" rx="48" ry="30"/>
+  </g>
+
+  <!-- Pearl 1: Hero 14.5mm Cool Silver-White Edison -->
+  <g transform="translate(925, 445)">
+    <circle r="92" fill="url(#pearlWhite)"/>
+    <ellipse cx="-28" cy="-34" rx="22" ry="14" transform="rotate(-24 -28 -34)" fill="#FFFFFF" opacity="0.88"/>
+    <ellipse cx="-14" cy="-16" rx="7" ry="4" fill="#FFFFFF" opacity="0.5"/>
+    <circle r="92" fill="none" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1"/>
+  </g>
+
+  <!-- Pearl 2: 13.5mm Champagne Gold Edison -->
+  <g transform="translate(1140, 360)">
+    <circle r="76" fill="url(#pearlChampagne)"/>
+    <ellipse cx="-24" cy="-28" rx="18" ry="11" transform="rotate(-22 -24 -28)" fill="#FFFDF8" opacity="0.85"/>
+  </g>
+
+  <!-- Pearl 3: 13mm Rose-Blush Edison -->
+  <g transform="translate(765, 345)">
+    <circle r="66" fill="url(#pearlRose)"/>
+    <ellipse cx="-20" cy="-24" rx="16" ry="10" transform="rotate(-25 -20 -24)" fill="#FFFFFF" opacity="0.85"/>
+  </g>
+
+  <!-- Pearl 4: 12.5mm Metallic Peacock Bronze -->
+  <g transform="translate(1195, 530)">
+    <circle r="60" fill="url(#pearlPeacock)"/>
+    <ellipse cx="-18" cy="-22" rx="15" ry="9" transform="rotate(-20 -18 -22)" fill="#F9F7F2" opacity="0.72"/>
+  </g>
+
+  <!-- Pearl 5: 12mm Soft Lavender -->
+  <g transform="translate(1045, 570)">
+    <circle r="52" fill="url(#pearlLavender)"/>
+    <ellipse cx="-16" cy="-19" rx="12" ry="8" transform="rotate(-24 -16 -19)" fill="#FFFFFF" opacity="0.82"/>
+  </g>
+
+  <!-- Pearl 6: 11.5mm Cool Alabaster -->
+  <g transform="translate(815, 548)">
+    <circle r="46" fill="url(#pearlWhite)"/>
+    <ellipse cx="-14" cy="-16" rx="11" ry="7" transform="rotate(-24 -14 -16)" fill="#FFFFFF" opacity="0.86"/>
+  </g>
+
+  <rect width="1600" height="900" filter="url(#grain)"/>
+</svg>
